@@ -1,5 +1,3 @@
-# Profiles &amp; Settings
-
 *[Origine document ](https://github.com/Ultimaker/Cura/wiki/Profiles-&-Settings) by Jaime van Kessel*
 
 Cura uses a stacked profile system. A schematic overview of this can be seen in the image below.
