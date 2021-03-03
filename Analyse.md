@@ -6,8 +6,8 @@
 
 ### View Active Configuration
 
-### View All Current Printer Quality
+### View All Current Printer Profiles
 
-### Set to Satndard Quality
+### Set to Standard Quality
 
 Experimental Function to fix an issue with unreconized Standard Quality information in the profile
