@@ -1,2 +1,2 @@
 # [Home](https://github.com/5axes/ProfilAnalyse/wiki)
-# [Profil & settings](https://github.com/5axes/ProfilAnalyse/wiki/Profil-settings)
+# [Profiles & settings](https://github.com/5axes/ProfilAnalyse/wiki/Profiles-&-Settings)
