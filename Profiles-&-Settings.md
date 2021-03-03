@@ -2,7 +2,7 @@
 
 Cura uses a stacked profile system. A schematic overview of this can be seen in the image below.
 
-![Machine instance](machine_instance_en.svg)
+![Machine instance](https://github.com/5axes/ProfilAnalyser/blob/main/Documentation/machine_instance_en.svg)
 
 ## Settings
 
@@ -28,7 +28,7 @@ When we ask for the value of "foo", we expect to get 25 as a result. The followi
 
 The profiles have some interdependency with one other, as can be seen in the picture below.
 
-![Profile Structure](Profile-Structure.png)
+![Profile Structure](https://github.com/5axes/ProfilAnalyser/blob/main/Documentation/Profile-Structure.png)
 
 ### User
 
