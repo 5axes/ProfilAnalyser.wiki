@@ -2,7 +2,7 @@
 
 ![Menu](https://github.com/5axes/ProfilAnalyser/blob/main/Images_doc/menu.jpg)
 
-### View Profil Analyse
+### View Profile Analyse
 
 View and compare the differents Profiles associated with the current printer.
 
